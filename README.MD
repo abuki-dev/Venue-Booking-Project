@@ -190,13 +190,13 @@ Every member works on **their own branch**, named after them. Work is committed 
 
 ## 🗓️ Project Phases
 
-| Phase | Goal                               | Status     |
-| ----- | ---------------------------------- | ---------- |
-| 1     | Team, repository and setup         | ✅ Done    |
-| 2     | Requirements and UML modeling      | ⏳ Planned |
-| 3     | Class diagram and code engineering | ⏳ Planned |
-| 4     | Collaborative implementation       | ⏳ Planned |
-| 5     | Unit testing with JUnit            | ⏳ Planned |
+| Phase | Goal                               | Status         |
+| ----- | ---------------------------------- | -------------- |
+| 1     | Team, repository and setup         | ✅ Done        |
+| 2     | Requirements and UML modeling      | 🔄 In progress |
+| 3     | Class diagram and code engineering | ⏳ Planned     |
+| 4     | Collaborative implementation       | ⏳ Planned     |
+| 5     | Unit testing with JUnit            | ⏳ Planned     |
 
 ## 👨‍💻 Our Team
 
