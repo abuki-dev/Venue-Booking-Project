@@ -33,7 +33,7 @@
 ### 1.4 Payment
 
 | ID     | Requirement                                                                                                                                          |
-| ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- | --- |
+| ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
 | CLI-14 | The system shall allow the Client intantly pay for a booking using the available payment options (Telebirr, CBE and other banks) .                   |
 | CLI-15 | The system shall ask the Client to enter the transaction ID of the payment.                                                                          |
 | CLI-16 | The system shall verify the payment by itself using the transaction ID entered by the Client.                                                        |
@@ -44,7 +44,7 @@
 | CLI-20 | The system shall add the price of any selected add-ons to the total amount.                                                                          |
 | CLI-22 | The system shall display the calculated total to the Client before the Client pays.                                                                  |
 | CLI-23 | The system shall recalculate the total automatically if the Client changes the selected days or add-ons.                                             |
-| CLI-24 | The system shall reject a booking request whose end date is before its start date.                                                                   |     |
+| CLI-24 | The system shall reject a booking request whose end date is before its start date.                                                                   |
 
 ### 1.5 Refund
 
