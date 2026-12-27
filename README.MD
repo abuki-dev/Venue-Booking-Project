@@ -5,10 +5,10 @@
 ### Integrated Event Venue Booking and Management System
 
 ![Java](https://img.shields.io/badge/Java-11-orange?logo=openjdk&logoColor=white)
-![UML](https://img.shields.io/badge/UML-Enterprise%20Architect-blue)
-![JUnit](https://img.shields.io/badge/Tests-JUnit%204-green)
-![Git](https://img.shields.io/badge/Workflow-Branches%20%2B%20Pull%20Requests-purple)
-![Type](https://img.shields.io/badge/App-Console-lightgrey)
+![UML](https://img.shields.io/badge/UML-Enterprise_Architect-blue)
+![JUnit](https://img.shields.io/badge/Testing-JUnit_4-lightgrey)
+![Git](https://img.shields.io/badge/Workflow-Branches_and_Pull_Requests-purple)
+![App](https://img.shields.io/badge/App-Console-lightgrey)
 
 **One system where a venue date can never be sold twice.** 📅🚫
 
