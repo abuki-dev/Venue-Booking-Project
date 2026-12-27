@@ -1,17 +1,58 @@
-import java.sql.Time;
-import java.util.Date;
 
+
+/**
+ * @author Limna
+ * @version 1.0
+ * @created 27-Dec-2026 02:37:34
+ */
 public class Booking {
-    private int bookingId;
-    private Date bookingDate;
-    private Time startTime;
-    private Time endTime;
-    private String status;
-    private double totalAmount;
-    private Payment payment;
 
-    public void createBooking() {}
-    public void approveBooking() {}
-    public void cancelBooking() {}
-    public double calculateTotal() { return totalAmount; }
-}
+	private int bookingid;
+	private LocalDate startDate;
+	private LocalDate endDate;
+	private LocalTime startTime;
+	private LocalTime endTime;
+	private int guestCount;
+	private String eventType;
+	private BookingStatus status;
+	private double totalAmount;
+	public Venue m_Venue;
+	public payment m_payment;
+	public Task m_Task;
+	public AddOn m_AddOn;
+
+	public Booking(){
+
+	}
+
+	public void finalize() throws Throwable {
+
+	}
+	public double calculateTotal(){
+		return 0;
+	}
+
+	/**
+	 * 
+	 * @param other
+	 */
+	public boolean overlaps(Booking other){
+		return false;
+	}
+
+	public void approve(){
+
+	}
+
+	/**
+	 * 
+	 * @param reason
+	 */
+	public void reject(String reason){
+
+	}
+
+	public void cancel(){
+
+	}
+}//end Booking
