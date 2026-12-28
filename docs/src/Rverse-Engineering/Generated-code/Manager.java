@@ -1,18 +1,15 @@
-import java.util.ArrayList;
 import java.util.List;
+import java.util.ArrayList;
 
 public class Manager extends User {
-    private int userId;
-    private String name;
-    private List<Booking> approvedBookings = new ArrayList<>();
+    private List<Venue> venues = new ArrayList<>();
 
-    public Manager() {
-        super();
+    public void approveBooking(Booking booking) {
     }
 
-    public int getUserId() { return userId; }
-    public void setUserId(int userId) { this.userId = userId; }
+    public void rejectBooking(Booking booking, String reason) {
+    }
 
-    public void approveBooking() {}
-    public void manageBooking() {}
+    public void assignTask(Task task, Staff staff) {
+    }
 }
