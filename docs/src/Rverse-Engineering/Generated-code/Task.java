@@ -1,35 +1,35 @@
-import java.util.Date;
+import java.time.LocalDate;
 
+
+
+/**
+ * @author Limna
+ * @version 1.0
+ * @created 27-Dec-2026 02:37:34
+ */
 public class Task {
-    private int taskId;
-    private String description;
-    private String status;
-    private Date assignedDate;
-    private Staff assignedBy;
-    private Report generatedReport;
 
-    public Task() {}
+	private int taskId;
+	private String description;
+	private LocalDate deadline;
+	private String status;
 
-    public Task(int taskId, String description, String status, Date assignedDate) {
-        this.taskId = taskId;
-        this.description = description;
-        this.status = status;
-        this.assignedDate = assignedDate;
-    }
+	public Task(){
 
-    public int getTaskId() { return taskId; }
-    public void setTaskId(int taskId) { this.taskId = taskId; }
+	}
 
-    public String getDescription() { return description; }
-    public void setDescription(String description) { this.description = description; }
+	public void finalize() throws Throwable {
 
-    public String getStatus() { return status; }
-    public void setStatus(String status) { this.status = status; }
+	}
+	public void markDone(){
 
-    public Date getAssignedDate() { return assignedDate; }
-    public void setAssignedDate(Date assignedDate) { this.assignedDate = assignedDate; }
+	}
 
-    public void assignTask() {}
-    public void viewTasks() {}
-    public void markTaskDone() { this.status = "Done"; }
-}
+	/**
+	 * 
+	 * @param reason
+	 */
+	public void reportProblem(String reason){
+
+	}
+}//end Task
