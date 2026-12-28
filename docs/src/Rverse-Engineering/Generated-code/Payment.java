@@ -1,39 +1,31 @@
-import java.util.Date;
 
-public class Payment {
-    private int paymentId;
-    private double amount;
-    private String paymentMethod;
-    private Date paymentDate;
-    private String status;
-    private Booking booking;
 
-    public Payment() {}
+/**
+ * @author Limna
+ * @version 1.0
+ * @created 27-Dec-2026 02:37:34
+ */
+public class payment {
 
-    public Payment(int paymentId, double amount, String paymentMethod, Date paymentDate, String status) {
-        this.paymentId = paymentId;
-        this.amount = amount;
-        this.paymentMethod = paymentMethod;
-        this.paymentDate = paymentDate;
-        this.status = status;
-    }
+	private int paymentId;
+	private String transactionId;
+	private double amount;
+	private String method;
+	private String status;
+	public Refund m_Refund;
 
-    public int getPaymentId() { return paymentId; }
-    public void setPaymentId(int paymentId) { this.paymentId = paymentId; }
+	public payment(){
 
-    public double getAmount() { return amount; }
-    public void setAmount(double amount) { this.amount = amount; }
+	}
 
-    public String getPaymentMethod() { return paymentMethod; }
-    public void setPaymentMethod(String paymentMethod) { this.paymentMethod = paymentMethod; }
+	public void finalize() throws Throwable {
 
-    public Date getPaymentDate() { return paymentDate; }
-    public void setPaymentDate(Date paymentDate) { this.paymentDate = paymentDate; }
-
-    public String getStatus() { return status; }
-    public void setStatus(String status) { this.status = status; }
-
-    public void makePayment() {}
-    public boolean verifyPayment() { return true; }
-    public void refundPayment() {}
-}
+	}
+	/**
+	 * 
+	 * @param gateway
+	 */
+	public boolean verifypayment(PaymentGateway gateway){
+		return false;
+	}
+}//end payment
