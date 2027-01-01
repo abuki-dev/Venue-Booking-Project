@@ -50,3 +50,4 @@ public class InMemoryVenueCategoryRepository implements Repository<VenueCategory
         return idGenerator.nextId("CAT");
     }
 }
+
